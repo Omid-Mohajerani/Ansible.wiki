@@ -83,3 +83,9 @@ ansible-inventory --list
 ansible-inventory --list --yaml
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/010_ansible-inventory-yaml.png?raw=true)
+***
+### -u
+```
+ansible -m ping  -u=root all
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/011_ansible_user.png?raw=true)
