@@ -35,3 +35,11 @@ ansible-doc file
 ansible -m copy -a "dest=hello content=world" localhost
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/003_Ansible_copy.png?raw=true)
+***
+
+### Check Mode
+```
+ansible -m copy -a "dest=hello content=world" localhost --check
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/004_Ansible_check_mode.png?raw=true)
+
