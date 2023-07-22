@@ -63,3 +63,11 @@ sudo ansible -m timezone -a "name=Europe/Berlin" localhost
 ansible -m command -a 'date' localhost
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/007_Ansible_command.png?raw=true)
+
+***
+
+### ansible-config dump
+```
+ansible-config dump --only-changed
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/008_ansible-config-dump.png?raw=true)
