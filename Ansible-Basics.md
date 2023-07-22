@@ -71,3 +71,11 @@ ansible -m command -a 'date' localhost
 ansible-config dump --only-changed
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/008_ansible-config-dump.png?raw=true)
+
+***
+
+### ansible-inventory
+```
+ansible-inventory --list
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/009_ansible-inventory.png?raw=true)
