@@ -49,3 +49,10 @@ ansible -m copy -a "dest=hello content=world" localhost --check
 ansible -m copy -a "dest=hello content=world" localhost --check --diff
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/005_Ansible_diff_mode.png?raw=true)
+***
+
+### timezone
+```
+sudo ansible -m timezone -a "name=Europe/Berlin" localhost
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/006_Ansible_timezone.png?raw=true)
