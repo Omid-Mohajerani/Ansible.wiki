@@ -42,4 +42,10 @@ ansible -m copy -a "dest=hello content=world" localhost
 ansible -m copy -a "dest=hello content=world" localhost --check
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/004_Ansible_check_mode.png?raw=true)
+***
 
+### Diff Mode
+```
+ansible -m copy -a "dest=hello content=world" localhost --check --diff
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/005_Ansible_diff_mode.png?raw=true)
