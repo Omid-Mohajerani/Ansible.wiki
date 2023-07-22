@@ -27,3 +27,11 @@ ansible -m ansible.builtin.file --args "dest=hello state=directory" localhost
 ansible-doc file 
 ```
 ![ansible-doc](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/002_ansible-doc.png?raw=true)
+
+***
+
+### Copy
+```
+ansible -m copy -a "dest=hello content=world" localhost
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/003_Ansible_copy.png?raw=true)
