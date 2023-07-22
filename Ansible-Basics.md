@@ -79,3 +79,7 @@ ansible-config dump --only-changed
 ansible-inventory --list
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/009_ansible-inventory.png?raw=true)
+```
+ansible-inventory --list --yaml
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/010_ansible-inventory-yaml.png?raw=true)
