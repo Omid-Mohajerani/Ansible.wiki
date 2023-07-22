@@ -56,3 +56,10 @@ ansible -m copy -a "dest=hello content=world" localhost --check --diff
 sudo ansible -m timezone -a "name=Europe/Berlin" localhost
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/006_Ansible_timezone.png?raw=true)
+***
+
+### command
+```
+ansible -m command -a 'date' localhost
+```
+![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/007_Ansible_command.png?raw=true)
