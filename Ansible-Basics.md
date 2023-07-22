@@ -1,3 +1,4 @@
+### Ping
 ```
 ansible -m ping localhost
 ```
