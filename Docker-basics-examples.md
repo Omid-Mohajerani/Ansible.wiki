@@ -8,3 +8,4 @@ attach to the c1 container
 ```console
 docker container attach c1
 ```
+For detaching we need to use Ctrl + P + Q 
