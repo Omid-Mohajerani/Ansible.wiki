@@ -235,3 +235,9 @@ hosts:
   template: explicit
   type: list
 ```
+***
+## ansible-galaxy 
+### collection list
+```
+ansible-galaxy collection list
+```
