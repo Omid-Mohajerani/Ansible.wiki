@@ -121,7 +121,11 @@ sudo ansible -m timezone -a "name=Europe/Berlin" localhost
 ```
 ansible -m command -a 'date' localhost
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/007_Ansible_command.png?raw=true)
+```console
+omidmohajerani@OM Ansible % ansible -m command -a 'date' localhost
+localhost | CHANGED | rc=0 >>
+Sun Jul 23 18:57:17 CEST 2023
+```
 
 ***
 
