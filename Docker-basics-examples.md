@@ -11,6 +11,7 @@ docker container attach c1
 For detaching we need to use Ctrl + P + Q 
 *** 
 ### Ansible docker examples 
+#### loop
 ```yml
 # docker container run --name c1 -it --detach python 
 
