@@ -245,3 +245,8 @@ ansible-galaxy collection list
 ```
 ansible-galaxy collection install community.general
 ```
+***
+### forks
+```console
+ansible -m ping --forks 1 all
+```
