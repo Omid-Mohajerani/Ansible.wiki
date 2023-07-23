@@ -59,7 +59,8 @@ docker container exec -i -t c1 bash
         tty: true
       loop: "{{ range(1, 5) }}"
 ```
-*** dynamic inventory for docker images 
+*** 
+#### dynamic inventory for docker images 
 
 ```console
 omidmohajerani@OM Ansible % cat dynamic-docker.yml
