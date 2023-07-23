@@ -236,8 +236,12 @@ hosts:
   type: list
 ```
 ***
-## ansible-galaxy 
-### collection list
+### ansible-galaxy 
+#### collection list
 ```
 ansible-galaxy collection list
+```
+#### collection install
+```
+ansible-galaxy collection install community.general
 ```
