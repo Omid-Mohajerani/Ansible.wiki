@@ -89,7 +89,25 @@ omidmohajerani@OM Ansible %
 ```
 ansible -m copy -a "dest=hello content=world" localhost --check --diff
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/005_Ansible_diff_mode.png?raw=true)
+```console
+omidmohajerani@OM Ansible % cat hello
+world%
+omidmohajerani@OM Ansible % ansible -m copy -a "dest=hello content=omid" localhost --check --diff
+--- before: hello
++++ after: /Users/omidmohajerani/.ansible/tmp/ansible-local-79719y9s1v_rl/tmpy_rxmx63
+@@ -1 +1 @@
+-world
+\ No newline at end of file
++omid
+\ No newline at end of file
+
+localhost | CHANGED => {
+    "changed": true
+}
+omidmohajerani@OM Ansible % cat hello
+world%
+omidmohajerani@OM Ansible %
+```
 ***
 
 ### timezone
