@@ -115,3 +115,20 @@ omidmohajerani@OM Ansible % ansible -m setup all -u root -a "filter=ansible_dist
     "changed": false
 }
 ```
+***
+###  ansible-doc -t keyword 
+```
+ansible-doc -t keyword hosts
+```
+OUTPUT:
+```console
+omidmohajerani@OM Ansible % ansible-doc -t keyword hosts
+hosts:
+  applies_to:
+  - Play
+  description: A list of groups, hosts or host pattern that translates into a list
+    of hosts that are the play's target.
+  priority: -2
+  template: explicit
+  type: list
+```
