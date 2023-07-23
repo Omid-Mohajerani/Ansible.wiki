@@ -59,3 +59,38 @@ docker container exec -i -t c1 bash
         tty: true
       loop: "{{ range(1, 5) }}"
 ```
+*** dynamic inventory for docker images 
+
+```console
+omidmohajerani@OM Ansible % cat dynamic-docker.yml
+plugin: community.docker.docker_containers
+```
+```console
+omidmohajerani@OM Ansible % ansible-inventory --list --yaml -i dynamic-docker.yml
+all:
+  children:
+    ungrouped:
+      hosts:
+        c1:
+          ansible_connection: community.docker.docker_api
+          ansible_docker_api_version: auto
+          ansible_docker_docker_host: unix://var/run/docker.sock
+          ansible_docker_timeout: 60
+          ansible_docker_tls: false
+          ansible_docker_use_ssh_client: false
+          ansible_docker_validate_certs: false
+          ansible_host: c1
+          docker_name: c1
+          docker_short_id: 7b7886ab957cc
+        c2:
+          ansible_connection: community.docker.docker_api
+          ansible_docker_api_version: auto
+          ansible_docker_docker_host: unix://var/run/docker.sock
+          ansible_docker_timeout: 60
+          ansible_docker_tls: false
+          ansible_docker_use_ssh_client: false
+          ansible_docker_validate_certs: false
+          ansible_host: c2
+          docker_name: c2
+          docker_short_id: a96e8cb01ee73
+```
