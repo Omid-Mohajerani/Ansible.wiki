@@ -35,3 +35,22 @@ For detaching we need to use Ctrl + P + Q
         - d1
         - d2
 ```
+```
+- name: Create containers to use as ansible managed nodes
+  hosts: localhost
+  
+  tasks:
+    - name: Create a container
+      community.docker.docker_container:
+        name: c1
+        image: python
+        interactive: true
+        tty: true
+    - name: Create a debian 12 container
+      community.docker.docker_container:
+        name: "d{{ item }}"
+        image: debian:12
+        interactive: true
+        tty: true
+      loop: "{{ range(1, 5) }}"
+```
