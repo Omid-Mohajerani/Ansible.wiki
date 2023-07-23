@@ -25,7 +25,7 @@ For detaching we need to use Ctrl + P + Q
         image: python
         interactive: true
         tty: true
-    - name : Create a debian 12 container
+    - name : Create 2 debian 12 containers
       community.docker.docker_container:
         name: "{{ item }}"
         image: debian:12
@@ -46,7 +46,7 @@ For detaching we need to use Ctrl + P + Q
         image: python
         interactive: true
         tty: true
-    - name: Create a debian 12 container
+    - name: Create 4 debian 12 containers
       community.docker.docker_container:
         name: "d{{ item }}"
         image: debian:12
