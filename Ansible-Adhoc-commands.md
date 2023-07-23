@@ -133,7 +133,11 @@ Sun Jul 23 18:57:17 CEST 2023
 ```
 ansible-config dump --only-changed
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/008_ansible-config-dump.png?raw=true)
+```console
+omidmohajerani@OM Ansible % ansible-config dump --only-changed
+CONFIG_FILE() = /Users/omidmohajerani/Ansible/ansible.cfg
+DEFAULT_HOST_LIST(/Users/omidmohajerani/Ansible/ansible.cfg) = ['/Users/omidmohajerani/Ansible/my_inventory']
+```
 
 ***
 
