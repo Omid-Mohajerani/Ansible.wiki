@@ -39,7 +39,7 @@ localhost | CHANGED => {
 ```
 ansible-doc file 
 ```
-![ansible-doc](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/002_ansible-doc.png?raw=true)
+
 
 ***
 
@@ -137,7 +137,29 @@ ansible-config dump --only-changed
 ```
 ansible-inventory --list
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/009_ansible-inventory.png?raw=true)
+```console
+omidmohajerani@OM Ansible % ansible-inventory --list
+{
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped"
+        ]
+    },
+    "ungrouped": {
+        "hosts": [
+            "68.183.76.59"
+        ]
+    }
+}
+omidmohajerani@OM Ansible % ansible-inventory --graph
+@all:
+  |--@ungrouped:
+  |  |--68.183.76.59
+omidmohajerani@OM Ansible %
+```
 ```
 ansible-inventory --list --yaml
 ```
