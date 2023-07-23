@@ -47,7 +47,25 @@ ansible-doc file
 ```
 ansible -m copy -a "dest=hello content=world" localhost
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/003_Ansible_copy.png?raw=true)
+```console
+omidmohajerani@OM Ansible % ansible -m copy -a "dest=hello content=world" localhost
+localhost | CHANGED => {
+    "changed": true,
+    "checksum": "7c211433f02071597741e6ff5a8ea34789abbf43",
+    "dest": "./hello",
+    "gid": 20,
+    "group": "staff",
+    "md5sum": "7d793037a0760186574b0282f2f435e7",
+    "mode": "0644",
+    "owner": "omidmohajerani",
+    "size": 5,
+    "src": "/Users/omidmohajerani/.ansible/tmp/ansible-tmp-1690131107.305643-79569-229553537072073/source",
+    "state": "file",
+    "uid": 501
+}
+omidmohajerani@OM Ansible % cat hello
+world%
+```
 ***
 
 ### Check Mode
