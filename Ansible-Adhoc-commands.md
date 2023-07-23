@@ -112,9 +112,9 @@ omidmohajerani@OM Ansible %
 
 ### timezone
 ```
-sudo ansible -m timezone -a "name=Europe/Berlin" localhost
+ansible -m timezone -a "name=Europe/Berlin" 
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/006_Ansible_timezone.png?raw=true)
+
 ***
 
 ### command
