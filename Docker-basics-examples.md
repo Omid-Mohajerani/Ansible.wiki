@@ -6,13 +6,13 @@ docker container run --name c1 -it --detach python
 ```
 attach to the c1 container
 ```console
-docker container attach c1
+docker container attach mycontainername
 ```
 For detaching we need to use Ctrl + P + Q 
 *** 
 ### attach using bash
 ```console
-docker container exec -i -t d1 bash
+docker container exec -i -t mycontainername bash
 ```
 ***
 ### Ansible docker examples 
