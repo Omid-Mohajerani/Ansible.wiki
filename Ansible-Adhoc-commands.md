@@ -98,3 +98,20 @@ we can filer the facts
 ```
 ansible -m setup all -u root -a "filter=ansible_distribution*"
 ```
+OUTPUT:
+```console
+omidmohajerani@OM Ansible % ansible -m setup all -u root -a "filter=ansible_distribution*"
+68.183.76.59 | SUCCESS => {
+    "ansible_facts": {
+        "ansible_distribution": "CentOS",
+        "ansible_distribution_file_parsed": true,
+        "ansible_distribution_file_path": "/etc/redhat-release",
+        "ansible_distribution_file_variety": "RedHat",
+        "ansible_distribution_major_version": "7",
+        "ansible_distribution_release": "Core",
+        "ansible_distribution_version": "7.9",
+        "discovered_interpreter_python": "/usr/bin/python"
+    },
+    "changed": false
+}
+```
