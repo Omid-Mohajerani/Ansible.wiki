@@ -82,7 +82,15 @@ ansible-inventory --list
 ```
 ansible-inventory --list --yaml
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/010_ansible-inventory-yaml.png?raw=true)
+OUTPUT:
+```console
+omidmohajerani@OM Ansible % ansible-inventory --list --yaml
+all:
+  children:
+    ungrouped:
+      hosts:
+        68.183.76.59: {}
+```
 ***
 ### -u
 ```
