@@ -9,3 +9,28 @@ attach to the c1 container
 docker container attach c1
 ```
 For detaching we need to use Ctrl + P + Q 
+*** 
+### Ansible docker examples 
+```yml
+# docker container run --name c1 -it --detach python 
+
+- name: Create containers to use as ansible managed nodes
+  hosts: localhost
+  
+  tasks:
+    - name: Create a container
+      community.docker.docker_container:
+        name: c1
+        image: python
+        interactive: true
+        tty: true
+    - name : Create a debian 12 container
+      community.docker.docker_container:
+        name: "{{ item }}"
+        image: debian:12
+        interactive: true
+        tty: true
+      loop:
+        - d1
+        - d2
+```
