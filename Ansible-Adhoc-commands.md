@@ -89,3 +89,8 @@ ansible-inventory --list --yaml
 ansible -m ping  -u=root all
 ```
 ![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/011_ansible_user.png?raw=true)
+***
+### Get facts
+```
+ansible -m setup all -u root
+```
