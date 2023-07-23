@@ -94,3 +94,7 @@ ansible -m ping  -u=root all
 ```
 ansible -m setup all -u root
 ```
+we can filer the facts
+```
+ansible -m setup all -u root -a "filter=ansible_distribution*"
+```
