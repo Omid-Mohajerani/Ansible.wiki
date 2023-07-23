@@ -10,6 +10,11 @@ docker container attach c1
 ```
 For detaching we need to use Ctrl + P + Q 
 *** 
+### attach using bash
+```console
+docker container exec -i -t d1 bash
+```
+***
 ### Ansible docker examples 
 #### loop
 ```yml
