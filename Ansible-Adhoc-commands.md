@@ -88,13 +88,22 @@ ansible-inventory --list --yaml
 ```
 ansible -m ping  -u=root all
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/011_ansible_user.png?raw=true)
+OUTPUT:
+```console
+68.183.76.59 | SUCCESS => {
+    "ansible_facts": {
+        "discovered_interpreter_python": "/usr/bin/python"
+    },
+    "changed": false,
+    "ping": "pong"
+}
+```
 ***
 ### Get facts
 ```
 ansible -m setup all -u root
 ```
-we can filer the facts
+we can filter the facts
 ```
 ansible -m setup all -u root -a "filter=ansible_distribution*"
 ```
