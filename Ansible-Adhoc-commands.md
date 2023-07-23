@@ -72,7 +72,17 @@ world%
 ```
 ansible -m copy -a "dest=hello content=world" localhost --check
 ```
-![](https://github.com/Omid-Mohajerani/Ansible/blob/main/screenshots/004_Ansible_check_mode.png?raw=true)
+```console
+omidmohajerani@OM Ansible % cat hello
+world%
+omidmohajerani@OM Ansible % ansible -m copy -a "dest=hello content=omid" localhost --check
+localhost | CHANGED => {
+    "changed": true
+}
+omidmohajerani@OM Ansible % cat hello
+world%
+omidmohajerani@OM Ansible %
+```
 ***
 
 ### Diff Mode
