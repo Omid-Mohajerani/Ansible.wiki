@@ -18,7 +18,20 @@ ansible -m ansible.builtin.file --args "dest=hello.txt state=touch" localhost
 ```
 ansible -m ansible.builtin.file --args "dest=hello state=directory" localhost
 ```
-![Ansibe Creating folder](https://raw.githubusercontent.com/Omid-Mohajerani/Ansible/main/screenshots/001_Ansible_creating_directory.png)
+```console
+omidmohajerani@OM Ansible % ansible -m ansible.builtin.file --args "dest=hello state=directory" localhost
+localhost | CHANGED => {
+    "changed": true,
+    "gid": 20,
+    "group": "staff",
+    "mode": "0755",
+    "owner": "omidmohajerani",
+    "path": "hello",
+    "size": 64,
+    "state": "directory",
+    "uid": 501
+}
+```
 
 ***
 
