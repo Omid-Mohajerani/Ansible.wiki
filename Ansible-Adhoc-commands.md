@@ -171,7 +171,6 @@ omidmohajerani@OM Ansible %
 ```
 ansible-inventory --list --yaml
 ```
-OUTPUT:
 ```console
 omidmohajerani@OM Ansible % ansible-inventory --list --yaml
 all:
@@ -185,7 +184,6 @@ all:
 ```
 ansible -m ping  -u=root all
 ```
-OUTPUT:
 ```console
 68.183.76.59 | SUCCESS => {
     "ansible_facts": {
@@ -204,7 +202,7 @@ we can filter the facts
 ```
 ansible -m setup all -u root -a "filter=ansible_distribution*"
 ```
-OUTPUT:
+
 ```console
 omidmohajerani@OM Ansible % ansible -m setup all -u root -a "filter=ansible_distribution*"
 68.183.76.59 | SUCCESS => {
@@ -226,7 +224,6 @@ omidmohajerani@OM Ansible % ansible -m setup all -u root -a "filter=ansible_dist
 ```
 ansible-doc -t keyword hosts
 ```
-OUTPUT:
 ```console
 omidmohajerani@OM Ansible % ansible-doc -t keyword hosts
 hosts:
