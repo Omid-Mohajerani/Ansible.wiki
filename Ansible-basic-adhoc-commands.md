@@ -254,3 +254,9 @@ ansible -m ping --forks 1 all
 ```console
 ansible -i inventory/test/ 192.168.0.1 -m ansible.builtin.setup
 ```
+```console
+omid@Ansilbe$ ansible -i inventory/test/ 192.168.0.1 -m ansible.builtin.setup | grep os_family
+        "ansible_os_family": "RedHat",
+omid@Ansilbe$ ansible -i inventory/test/ 192.168.0.1 -m ansible.builtin.setup | grep ansible_distribution_major_version
+        "ansible_distribution_major_version": "8",
+```
