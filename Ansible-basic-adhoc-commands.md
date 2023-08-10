@@ -250,3 +250,7 @@ ansible-galaxy collection install community.general
 ```console
 ansible -m ping --forks 1 all
 ```
+### Get Ansible Facts
+```console
+ansible -i inventory/test/ 192.168.0.1 -m ansible.builtin.setup
+```
